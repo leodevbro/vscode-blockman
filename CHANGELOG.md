@@ -4,6 +4,10 @@ All notable changes to the "blockman" extension will be documented in this file.
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [1.7.10] - 2026-11-04
+
+-   Update README file
+
 ## [1.7.9] - 2026-07-17
 
 -   Fix extension activation error because of the latest update (1.129.0) changes of VS Code

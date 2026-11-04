@@ -1,13 +1,14 @@
 <p align="left">
   <a href="https://marketplace.visualstudio.com/items?itemName=leodevbro.blockman">
-    <img alt="VS Code Marketplace Installs" src="https://img.shields.io/visual-studio-marketplace/i/leodevbro.blockman"></a>
+    <img alt="Visual Studio Marketplace Installs (short)" src="https://vsmarketplacebadges.dev/installs-short/leodevbro.blockman.svg"></a>
   <a href="https://marketplace.visualstudio.com/items?itemName=leodevbro.blockman">
-    <img alt="VS Code Marketplace Downloads" src="https://img.shields.io/visual-studio-marketplace/d/leodevbro.blockman"></a>
+    <img alt="Visual Studio Marketplace Downloads (short)" src="https://vsmarketplacebadges.dev/downloads-short/leodevbro.blockman.svg"></a>
   <a href="https://marketplace.visualstudio.com/items?itemName=leodevbro.blockman">
-    <img alt="VS Code Marketplace Version" src="https://img.shields.io/visual-studio-marketplace/v/leodevbro.blockman"></a>
+    <img alt="Visual Studio Marketplace Version" src="https://vsmarketplacebadges.dev/version/leodevbro.blockman.svg"></a>
   <a href="https://marketplace.visualstudio.com/items?itemName=leodevbro.blockman">
-    <img alt="VS Code Marketplace Rating" src="https://img.shields.io/visual-studio-marketplace/r/leodevbro.blockman"></a>
-
+    <img alt="Visual Studio Marketplace Rating (short)" src="https://vsmarketplacebadges.dev/rating-short/leodevbro.blockman.svg"></a>
+  <a href="https://git.ge/@leodevbro/">
+    <img alt="listed on git.ge" src="https://git.ge/badge.svg"></a>
 </p>
 
 <p><strong><a href="#donation">Donation</a></strong> is really appreciated. Blockman is a hard work of many months. My name is <a href="https://leodevbro.github.io">Levan Katsadze (ლევან კაცაძე)</a>, 1995-03-03, from Tbilisi, <a href="https://en.wikipedia.org/wiki/Georgia_(country)">Georgia (Not USA)</a>.</p>
@@ -26,8 +27,8 @@
 <p><strong>For better experience:</strong> Blockman will ask you to change these 7 items in VS Code settings (only one-time at the installation event). These 7 settings are very non-vital, so maybe you don't even need to backup them first.</p>
 
 ```jsonc
-// settings.json (User/Global config, not Workspace config)
-// To open this file in VS Code, press F1, type 'settings json' and choose 'Preferences: Open Settings (JSON)'
+// settings.json (User/Application config, not Workspace config)
+// To open this file in VS Code, press F1, type 'settings json' and choose 'Preferences: Open User Settings (JSON)'
 {
     // ...
     "editor.inlayHints.enabled": "off",
