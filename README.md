@@ -8,7 +8,7 @@
   <a href="https://marketplace.visualstudio.com/items?itemName=leodevbro.blockman">
     <img alt="Visual Studio Marketplace Rating (short)" src="https://vsmarketplacebadges.dev/rating-short/leodevbro.blockman.svg"></a>
   <a href="https://git.ge/@leodevbro/">
-    <img alt="listed on git.ge" src="https://git.ge/badge.svg"></a>
+    <img alt="listed on git.ge" src="https://git.ge/badge-4x.png" width="104" height="20"></a>
 </p>
 
 <p><strong><a href="#donation">Donation</a></strong> is really appreciated. Blockman is a hard work of many months. My name is <a href="https://leodevbro.github.io">Levan Katsadze (ლევან კაცაძე)</a>, 1995-03-03, from Tbilisi, <a href="https://en.wikipedia.org/wiki/Georgia_(country)">Georgia (Not USA)</a>.</p>
